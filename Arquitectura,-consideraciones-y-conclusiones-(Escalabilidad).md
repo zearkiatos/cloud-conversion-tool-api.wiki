@@ -1,0 +1,1 @@
+En el documento adjunto podrás evidenciar el documento de arquitectura, consideraciones y conclusiones: 
