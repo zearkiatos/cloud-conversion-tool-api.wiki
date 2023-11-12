@@ -12,6 +12,6 @@
 ***
 
 # 2. [Cloud Convertion Tool API (Semana 4 a 5)]()
-* ## [Resultados de las pruebas de carga](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Resultados-de-las-pruebas-de-carga)
+* ## [Resultados de las pruebas de carga (Escalabilidad)](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Resultados-de-las-pruebas-de-carga)
 * ## [Arquitectura, conclusiones y consideraciones]()
 
