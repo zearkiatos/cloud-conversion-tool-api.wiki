@@ -16,5 +16,5 @@
 * ## [Arquitectura Wiki](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Arquitectura-(Escalabilidad))
 * ## [Arquitectura, conclusiones y consideraciones](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Arquitectura,-consideraciones-y-conclusiones-(Escalabilidad))
 * ## [Análisis de Capacidad y resultados de las pruebas](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/An%C3%A1lisis-de-capacidad-y-resultados-de-las-pruebas)
-* ## [Presentación sustentación](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Presentaci%C3%B3n-%E2%80%90-Plan-de-Capacidad-(Escalabilidad))
+* ## [Presentación ‐ Plan de Capacidad (Escalabilidad)](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Presentaci%C3%B3n-%E2%80%90-Plan-de-Capacidad-(Escalabilidad))
 
