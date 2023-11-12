@@ -1,4 +1,4 @@
-# Proyecto Cloud Converse Tool (Semana 1 a 3)
+# Proyecto Cloud Converse Tool
 
 ## Miembros - Equipo de trabajo - Grupo 04
 
