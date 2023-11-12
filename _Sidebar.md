@@ -14,5 +14,5 @@
 # 2. [Cloud Convertion Tool API (Semana 4 a 5)]()
 * ## [Resultados de las pruebas de carga (Escalabilidad)](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Resultados-de-las-pruebas-de-carga)
 * ## [Arquitectura Wiki](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Arquitectura-(Escalabilidad))
-* ## [Arquitectura, conclusiones y consideraciones]()
+* ## [Arquitectura, conclusiones y consideraciones](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Arquitectura,-consideraciones-y-conclusiones-(Escalabilidad))
 
