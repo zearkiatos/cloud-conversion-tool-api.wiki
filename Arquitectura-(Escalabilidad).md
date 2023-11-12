@@ -8,7 +8,7 @@
 
 ## Vista de despliegue
 
-![image](https://github.com/zearkiatos/cloud-conversion-tool-api/assets/123474270/0fed899d-b37b-46ee-9ccd-28ac4ac43399)
+![image](![Deployment Diagram](https://github.com/zearkiatos/cloud-conversion-tool-api/assets/123474270/d401d5e7-e401-44a2-8f6b-0acd12ed7478))
 
 ## Vista funcional
 
