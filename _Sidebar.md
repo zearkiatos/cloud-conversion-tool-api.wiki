@@ -13,5 +13,5 @@
 
 # 2. Semana 5
 * ## [Resultados de las pruebas de carga](https://github.com/zearkiatos/cloud-conversion-tool-api/wiki/Resultados-de-las-pruebas-de-carga)
-
+* ## [Arquitectura, conclusiones y consideraciones]()
 
