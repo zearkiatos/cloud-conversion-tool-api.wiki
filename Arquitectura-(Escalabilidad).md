@@ -12,4 +12,4 @@
 
 ## Vista funcional
 
-![image](https://github.com/zearkiatos/cloud-conversion-tool-api/assets/123474270/10fe8344-69fd-4ecb-9a9a-dbad1ebc56b1)
+![cloud-converse-tool-functional-diagrams-v2](https://github.com/zearkiatos/cloud-conversion-tool-api/assets/10298615/e13fa61d-c8d2-4ab2-b025-08d6f8bf8286)
