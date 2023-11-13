@@ -8,6 +8,7 @@
 | ------------------------|----------------------------|
 |[4.1.1](https://github.com/zearkiatos/cloud-conversion-tool-api/releases/tag/4.1.1)|Semana 2                             |
 |[5.0.2](https://github.com/zearkiatos/cloud-conversion-tool-api/releases/tag/5.0.2)|Semana 3                             |
+|[5.0.5](https://github.com/zearkiatos/cloud-conversion-tool-api/releases/tag/5.0.5)|Semana 5                             |
 
 ## Repositorio cloud-conversion-tool-formatter-api
 
