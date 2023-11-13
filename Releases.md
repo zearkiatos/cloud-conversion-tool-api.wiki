@@ -17,3 +17,7 @@
 | Release                 |Semana                       |
 | ------------------------|----------------------------|
 |[2.0.1](https://github.com/zearkiatos/cloud-conversion-tool-formatter-api/releases/tag/2.0.1)|Semana 3                             |
+|[3.0.0](https://github.com/zearkiatos/cloud-conversion-tool-formatter-api/releases/tag/3.0.0)|Semana 5                             |
+
+
+
