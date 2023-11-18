@@ -5,4 +5,5 @@ A continuación referenciamos los diferentes entregables indicados en la rúbric
 3. Análisis:
 4. Documento de evidencias:
 5. 
+6. Presentación:
 
