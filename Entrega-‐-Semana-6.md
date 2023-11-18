@@ -2,5 +2,6 @@ A continuación referenciamos los diferentes entregables indicados en la rúbric
 
 1. Documento de arquitectura:
 2. Video de demostración:
-3. Documento de evidencia:
+3. Análisis 
+3. Documento de evidencias:
 
