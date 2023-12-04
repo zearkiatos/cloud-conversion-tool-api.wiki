@@ -4,4 +4,4 @@ A continuación referenciamos los diferentes entregables indicados en la rúbric
 2. Video de demostración: [Ver aquí]()
 3. Análisis de capacidad y resultado de las pruebas: [Descargar]()
 4. Presentación: [Descargar]()
-5. Arquitectura Wiki: [Clic aquí]()
+
